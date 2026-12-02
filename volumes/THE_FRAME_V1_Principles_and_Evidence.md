@@ -1,9 +1,9 @@
 ---
 title: "THE FRAME Playbook · V1 · Principles & Evidence"
 volume: 1
-version: "2.1"
-date: 2026-10-29
-days_covered: "Every phase, from Day 1 (Sat 31 Oct 2026) onward"
+version: "2.2"
+date: 2026-12-01
+days_covered: "Every phase, from Day 1 (Tue 1 Dec 2026) onward"
 printables:
   - "W1 Command sheet (laws and effort-scale boxes) · A3 landscape"
 sources:
@@ -18,6 +18,11 @@ sources:
   - "Moesgaard et al. 2022, Sports Medicine 52(7):1647–1666 (periodisation)"
   - "Spiering et al. 2021, J Strength Cond Res 35(5):1449–1458 (maintenance dose)"
   - "Kotarsky et al. 2018, J Strength Cond Res 32(3):651–659 (progressive push-ups)"
+  - "Kikuchi and Nakazato 2017, J Exerc Sci Fit 15(1):37–42 (push-ups versus bench press, size and strength)"
+  - "Wolf et al. 2023, International Journal of Strength and Conditioning (range of motion)"
+  - "Maeo et al. 2021, Med Sci Sports Exerc 53(4):825–837 (seated versus prone leg curl)"
+  - "Maeo et al. 2023, European Journal of Sport Science (overhead versus neutral triceps extension)"
+  - "Kinoshita et al. 2023, Frontiers in Physiology 14:1272106 (standing versus seated calf raise)"
   - "Benito et al. 2020, IJERPH (average muscle gain in trials)"
   - "Hubal et al. 2005, Med Sci Sports Exerc 37(6):964–972 (individual variation)"
   - "Iraki et al. 2019, Sports 7(7):154 (rate of gain)"
@@ -50,10 +55,10 @@ Read it once now. Come back when a rule seems odd, or when a gate decision needs
 | # | Law | THE FRAME rule | Grade |
 | --- | --- | --- | --- |
 | 1 | Effort decides growth | Most sets end 1–3 reps short of failure | Moderate |
-| 2 | Load is flexible | Any column builds muscle if the set is hard; past 30 reps, climb a rung | Strong (load range) · Practice (cap) |
+| 2 | Load is flexible | Bodyweight and gym options both build muscle if the set is hard; past 30 reps, move up a level | Strong (load range) · Practice (cap) |
 | 3 | Volume drives size | Weekly hard sets per muscle rise block by block | Strong |
 | 4 | Frequency spreads the work | Each muscle twice a week | Moderate |
-| 5 | Progress is earned | Double progression and ladders; every set logged | Practice |
+| 5 | Progress is earned | Double progression inside a level, then the next level; every set logged | Practice |
 | 6 | Rest enough | 2–3 min on big moves, 60–90 s on small ones | Moderate |
 | 7 | Recover on purpose | Deload every sixth week; sleep first | Practice, with limited trial data |
 | 8 | Train for the phase | Gain is volume-led; Strength uses heavier, periodised loads | Strong |
@@ -72,27 +77,28 @@ Read it once now. Come back when a rule seems odd, or when a gate decision needs
 
 **What it means for you.**
 
-- In the Bodyweight and Intermediary columns, loads are light. Take safe moves such as push-ups, rows, curls and calf raises close to failure, at RIR 0–1.
-- With heavier kit, RIR 1–3 is enough.
+- When an option gives you 15 or more reps, the load is light. That is true of most bodyweight options at Beginner and Intermediate. Take safe moves such as push-ups, rows, curls and calf raises close to failure, at RIR 0–1.
+- With heavier gym loads, RIR 1–3 is enough.
 - Moves that load the spine or knee never go below RIR 2. The small extra stimulus isn't worth the risk.
 
 **Grade.** Moderate.
 
-### Law 2 · Load is flexible, which is why the three columns work
+### Law 2 · Load is flexible, which is why bodyweight and gym options are interchangeable
 
-**Rule.** The Bodyweight, Intermediary and Ideal versions all build muscle when the set is hard. Once a set passes 30 reps, climb a rung.
+**Rule.** At every level, the bodyweight and the gym option both build muscle when the set is hard. Once a bodyweight set passes 30 reps, move that exercise up a level.
 
 **Evidence.**
 
 - **Light and heavy loads grow muscle about equally.** When sets went to failure, loads at or below 60% of one-rep max grew muscle about as well as heavier loads. Heavy loads built more one-rep-max strength ([Schoenfeld et al., 2017](https://pubmed.ncbi.nlm.nih.gov/28834797/)).
 - **This held in trained men.** Sets of 25–35 reps grew muscle comparably to sets of 8–12, while heavier loads won for strength ([Schoenfeld et al., 2015](https://lida.sport-iat.de/ta/Record/4037869?lng=en)).
-- **Progressive push-ups matched bench pressing for strength.** In a 4-week trial, they raised bench-press strength as much as bench pressing did ([Kotarsky et al., 2018](https://pubmed.ncbi.nlm.nih.gov/29466268/)). Muscle thickness didn't change in either group over so short a trial, so this is strength evidence, not size evidence.
+- **Progressive push-ups matched bench pressing for strength.** In a 4-week trial, they raised bench-press strength as much as bench pressing did ([Kotarsky et al., 2018](https://pubmed.ncbi.nlm.nih.gov/29466268/)). Muscle thickness didn't change in either group over so short a trial, so that trial is strength evidence, not size evidence.
+- **Over 8 weeks, push-ups and bench pressing grew muscle alike.** With the bench press set at 40% of one-rep max and push-ups adjusted to the same load, both groups gained chest and triceps thickness and strength similarly ([Kikuchi and Nakazato, 2017](https://pubmed.ncbi.nlm.nih.gov/29541130/)).
 
 **What it means for you.**
 
-- The column changes the tool, not the result, as long as effort is high.
-- The light columns cost more reps and more discomfort, and they build less maximal strength.
-- That is why the Ideal column matters more from Phase III (Strength).
+- The option changes the tool, not the result, as long as effort is high. Train at home or at the gym on any given day without losing ground.
+- Light bodyweight options cost more reps and more discomfort, and they build less maximal strength.
+- That is why the gym options, especially at Advanced, matter more for strength, and most of all from Phase III.
 
 **Why the cap is 30 reps (practice rule).** The low-load studies that matched heavy-load growth used sets of roughly 25–35 reps. Past that, sets turn into tests of discomfort. Effort is also harder to judge: RIR guesses get much less accurate in sets longer than 12 reps (see Law 5).
 
@@ -124,7 +130,7 @@ Read it once now. Come back when a rule seems odd, or when a gate decision needs
 
 ### Law 5 · Progress is earned
 
-**Rule.** Use double progression: hit the top of the rep range on every set at the target RIR, then add load or climb a rung. Restart at the bottom of the range, and log every working set.
+**Rule.** Use double progression: hit the top of the rep range on every set at the target RIR, then add load or make the bodyweight option harder. When that stops working, move the exercise up a level. Restart at the bottom of the range, and log every working set.
 
 **Evidence.**
 
@@ -175,25 +181,30 @@ Read it once now. Come back when a rule seems odd, or when a gate decision needs
 - **Periodising helps strength, not size.** With volume equal, periodising volume and intensity improved one-rep-max strength over non-periodised training, but did not change muscle growth ([Moesgaard et al., 2022](https://pubmed.ncbi.nlm.nih.gov/35044672/)).
 - **Heavier loads build more one-rep-max strength.** Heavy loads also outperformed light ones for one-rep-max strength ([Schoenfeld et al., 2017](https://pubmed.ncbi.nlm.nih.gov/28834797/)).
 
-**What it means for you.** Don't overthink periodisation while chasing size; do plan it when chasing strength. This is why the Ideal column, or a gym chosen at Gate 1, becomes more valuable from Gate 2.
+**What it means for you.** Don't overthink periodisation while chasing size; do plan it when chasing strength. This is why the Advanced gym options become more valuable from Gate 2.
 
 **Grade.** Strong.
 
-## 4. The three columns in practice
+## 4. Three levels, two options
 
-**Every exercise row has three versions, and the rules don't change between them.**
+**Every exercise has three levels, and each level has a bodyweight option and a gym option.** The rules don't change between them.
 
-| Column | What it uses | Best for | Watch for |
+| Option | What it uses | Best for | Watch for |
 | --- | --- | --- | --- |
-| Bodyweight | Body, floor, wall, door frame, stairs, a sturdy chair or table | Starting today; travel weeks | Legs outgrow it fast; pulling is limited |
-| Intermediary | Backpack with 2 kg packets or books, water bottles, buckets, jerrycans, towel, bedsheet in a door, inner tube | Adding load before buying kit | Anchors: a solid door that opens away from you, locked; a heavy table only |
-| Ideal | Pull-up bar, bands, dumbbells, rings (gym swaps from Gate 1) | Strength work and heavy legs | Cost; loads jump in steps |
+| Bodyweight (B1–B3) | Body, floor, wall, door frame, stairs, a sturdy chair or table, a bar; rings or straps at Advanced | Training at home, travel weeks, skill and control | Legs outgrow it faster; side delts are hard to load |
+| Gym (G1–G3) | Machines first, then cables and dumbbells, then barbells | Heavy legs, measurable strength, small muscles | Learn each new level with light loads; use pins or a spotter on the bench |
 
-1. **Pick the hardest column you can set up today.** Mixing columns inside one session is fine.
-2. **Keep sets, reps and RIR identical** whichever column you use.
-3. **In the light columns, push safe moves closer to failure** (Law 1).
-4. **Climb when a set passes 30 reps** (Law 2), or move to the next column.
-5. **Log the column you used** on the Calendar sheet, so the weekly review can see when you outgrew one.
+| Level | What changes | Typically |
+| --- | --- | --- |
+| Beginner | Learn the move and own the range | Weeks 1–6 |
+| Intermediate | Harder leverage or free weights | Weeks 7–17 |
+| Advanced | Hardest leverage, single-limb work, or barbells | Phase II onward |
+
+1. **Use your current level for each move**, in whichever option suits the day. Mixing options inside one session is fine.
+2. **Keep sets, reps and RIR identical** whichever option you use.
+3. **With light bodyweight options, push safe moves closer to failure** (Law 1).
+4. **Move up a level** when every set reaches the top of the range at the target RIR in two sessions running, or a bodyweight set passes 30 reps (Law 2). V2 section 7 has the full rules.
+5. **Log the code you used** (B1–B3 or G1–G3) on the Log sheet, so the weekly review can see each move's progress.
 
 ## 5. The effort scale
 
@@ -230,7 +241,7 @@ The table below is THE FRAME's planning projection, built from those sources. It
 | --- | --- | --- | --- | --- | --- |
 | I · Build | 1–119 | About level in Lane B | 2–4 cm down by Day 120 | About +2–3 kg at best | Every retest: push-ups, pull-up progress, split squats |
 | Reset phase | 120–133 | Up 0.5–1 kg as glycogen and water return after the mini-cut | About level | — | Strength recovers |
-| II · Gain | 134–259 | +0.19–0.25 kg a week to start | Rising no faster than 0.5 cm per two weeks | About +1.5–2.5 kg | Loads and rungs up every cycle |
+| II · Lean gain | 134–259 | About +0.2 kg a week at most | Capped at 82 cm | About +1.5–2.5 kg | Loads up every cycle; most moves reach Advanced |
 | III · Strength | 260–315 | About level | About level | Held | Heavier loads on the main moves |
 | IV · Consolidate | 316–364 | About level | About level | Held | The two weakest tests improve |
 | Year 1 total | 1–365 | — | — | About +4–5 kg | — |
@@ -243,8 +254,8 @@ The table below is THE FRAME's planning projection, built from those sources. It
 
 | Loop | Sensor | Target | Rule | What you change | How often |
 | --- | --- | --- | --- | --- | --- |
-| Training | Log: reps, load, RIR, pain | Top of the rep range at the target RIR | Double progression; fatigue rule | Load, rung, sets | Every session; reviewed weekly |
-| Fuel | 7-day average weight; weekly waist | The lane's band in kg per week | Two weeks off-band → change by 150–200 kcal | Carbohydrate first, about one fist of ugali or rice a day | Weekly (Saturday) |
+| Training | Log: reps, load, RIR, pain, option code | Top of the rep range at the target RIR | Double progression; level rules; fatigue rule | Load, level, sets | Every session; reviewed weekly |
+| Fuel | 7-day average weight; weekly waist | The lane's band in kg per week | Two weeks off-band → change by 150–200 kcal | Carbohydrate first, about one fist of ugali or rice a day | Weekly (Tuesday) |
 | Recovery | Sleep hours, rep trend, pain scores | 7.5–8.5 h in bed; reps steady or rising; knee pain 3/10 or less | Fatigue rule, deloads, pain rules | Sets, RIR, range of motion | Daily, reviewed weekly |
 | Phase | Test battery, trends, adherence | Gate criteria | Gate rules, with a default if data is missing | Phase plan, lane, kit | Days 120, 260, 316 and 365 |
 
@@ -279,13 +290,29 @@ THE FRAME is not medical advice. It never diagnoses.
 - **"Light weights only tone."** Light loads grow muscle about as well as heavy ones when the sets are hard ([Schoenfeld et al., 2017](https://pubmed.ncbi.nlm.nih.gov/28834797/)).
 - **"Every set must go to failure."** Growth improves near failure, but strength doesn't need it, and RIR 1–3 works ([Robinson et al., 2024](https://doi.org/10.1007/s40279-024-02069-2)).
 - **"More is always better."** Volume helps with diminishing returns, and faster for strength ([Pelland et al., 2026](https://sponet.de/sponet/Record/4097139?lng=en)).
+- **"Lifting will make me bulky."** Muscle comes slowly: the average measured gain across trials in healthy men was about 1.5 kg ([Benito et al., 2020](https://portalcientifico.upm.es/en/ipublic/item/6112286)). Bulk comes from a large calorie surplus, and THE FRAME caps both the surplus and the waist.
 - **"Never round your back."** Rounding has not been shown to cause back pain. Sudden jumps in load are the real risk, so loads build gradually.
+
+## 10. Why these exercises
+
+**The moves were picked so that every level, at home or at the gym, trains the target muscle through a long range and lets you load it progressively.**
+
+- **Bodyweight options are real training.** Push-ups and bench pressing produced similar muscle and strength gains at matched loads ([Kikuchi and Nakazato, 2017](https://pubmed.ncbi.nlm.nih.gov/29541130/)), and progressive push-ups raised bench-press strength as much as bench pressing ([Kotarsky et al., 2018](https://pubmed.ncbi.nlm.nih.gov/29466268/)).
+- **Full range by default, and long muscle lengths where possible.** A meta-analysis found full range of motion generally at least as good as partial range, with a possible extra benefit from partial reps at long muscle lengths ([Wolf et al., 2023](https://doaj.org/article/99e86b317bec40f5abc2f0008358737e)). Hence the deficit push-ups, deficit Bulgarians and stretch pauses at Advanced.
+- **Seated leg curls over lying ones.** In a 12-week trial, the seated leg curl grew the whole hamstrings 14% against 9% for the lying curl, because sitting stretches them more ([Maeo et al., 2021](https://pubmed.ncbi.nlm.nih.gov/33009197/)).
+- **Overhead triceps work.** Elbow extensions with the arm overhead grew the triceps substantially more than the same exercise with the arm by the side, even with lighter loads ([Maeo et al., 2023](https://informahealthcare.com/doi/full/10.1080/17461391.2022.2100279)).
+- **Standing calf raises.** Standing calf raises grew the whole calf 5.6% against 2.1% for seated ones over 12 weeks, mostly through the gastrocnemius ([Kinoshita et al., 2023](https://www.frontiersin.org/articles/10.3389/fphys.2023.1272106/full)). The seated version stays on Lower B for the soleus.
+- **Heavier gym options for strength.** Light and heavy loads grow muscle similarly, but heavier loads build more one-rep-max strength ([Schoenfeld et al., 2017](https://pubmed.ncbi.nlm.nih.gov/28834797/)). That is the job of the G3 options and the Strength phase.
+- **Machines first at the gym (practice).** They are the easiest to learn and load safely, so the effort goes into the muscle rather than balance.
+- **Single-leg work for the knee (practice, with consensus support).** Split squats, step-ups and hip work load the legs hard at a depth you control, in line with the patellofemoral pain consensus ([Collins et al., 2018](https://bjsm.bmj.com/content/52/18/1170)).
+
+**Grade.** Moderate for the long-length choices (single trials, consistent direction); Strong for the load range; Practice for machines-first.
 
 ## Wall sheets in this volume
 
-V1 no longer has a sheet of its own. The eight laws and the effort scale are boxes on W1, the Command sheet (A3 landscape), so they sit beside the horizon and the week rather than on a separate A4.
+The eight laws and the effort scale are boxes on W1, the Command sheet (A3 landscape).
 
-File: `THE_FRAME_v2.1_Phase_I_Wall_Sheets_A3.pdf`, page 1. It is set in Google Sans Flex, grayscale-safe and ink-light.
+File: `THE_FRAME_v2.2_Phase_I_Wall_Sheets_A3.pdf`, page 1. It is set in Google Sans Flex, grayscale-safe and ink-light.
 
 ## Decision gates
 
@@ -300,8 +327,12 @@ No decision is due in V1. Every gate in V2 and V3 applies these laws. Gate defau
 - Halperin I, et al. Accuracy in predicting repetitions to task failure in resistance exercise: a scoping review and exploratory meta-analysis. *Sports Medicine* 2022;52(2):377–390. https://pubmed.ncbi.nlm.nih.gov/34542869/
 - Hubal MJ, et al. Variability in muscle size and strength gain after unilateral resistance training. *Med Sci Sports Exerc* 2005;37(6):964–972. https://pubmed.ncbi.nlm.nih.gov/15947721/
 - Iraki J, Fitschen P, Espinar S, Helms E. Nutrition recommendations for bodybuilders in the off-season: a narrative review. *Sports* 2019;7(7):154. https://pubmed.ncbi.nlm.nih.gov/31247944/
+- Kikuchi N, Nakazato K. Low-load bench press and push-up induce similar muscle hypertrophy and strength gain. *J Exerc Sci Fit* 2017;15(1):37–42. https://pubmed.ncbi.nlm.nih.gov/29541130/
+- Kinoshita M, Maeo S, et al. Triceps surae muscle hypertrophy is greater after standing versus seated calf-raise training. *Front Physiol* 2023;14:1272106. https://www.frontiersin.org/articles/10.3389/fphys.2023.1272106/full
 - Kotarsky CJ, et al. Effect of progressive calisthenic push-up training on muscle strength and thickness. *J Strength Cond Res* 2018;32(3):651–659. https://pubmed.ncbi.nlm.nih.gov/29466268/
 - Lasevicius T, et al. Muscle failure promotes greater muscle hypertrophy in low-load but not in high-load resistance training. *J Strength Cond Res* 2022;36(2):346–351. https://pubmed.ncbi.nlm.nih.gov/31895290/
+- Maeo S, et al. Greater hamstrings muscle hypertrophy but similar damage protection after training at long versus short muscle lengths. *Med Sci Sports Exerc* 2021;53(4):825–837. https://pubmed.ncbi.nlm.nih.gov/33009197/
+- Maeo S, et al. Triceps brachii hypertrophy is substantially greater after elbow extension training performed in the overhead versus neutral arm position. *Eur J Sport Sci* 2023. https://informahealthcare.com/doi/full/10.1080/17461391.2022.2100279
 - Moesgaard L, et al. Effects of periodization on strength and muscle hypertrophy in volume-equated resistance training programs: a systematic review and meta-analysis. *Sports Medicine* 2022;52(7):1647–1666. https://pubmed.ncbi.nlm.nih.gov/35044672/
 - Pelland JC, et al. The resistance training dose response: meta-regressions exploring the effects of weekly volume and frequency on muscle hypertrophy and strength gains. *Sports Medicine* 2026;56. https://sponet.de/sponet/Record/4097139?lng=en (preprint: https://sportrxiv.org/index.php/server/preprint/view/460)
 - Robinson ZP, et al. Exploring the dose–response relationship between estimated resistance training proximity to failure, strength gain, and muscle hypertrophy: a series of meta-regressions. *Sports Medicine* 2024;54(9):2209–2231. https://doi.org/10.1007/s40279-024-02069-2
@@ -313,6 +344,7 @@ No decision is due in V1. Every gate in V2 and V3 applies these laws. Gate defau
 - Spiering BA, Mujika I, Sharp MA, Foulis SA. Maintaining physical performance: the minimal dose of exercise needed to preserve endurance and strength over time. *J Strength Cond Res* 2021;35(5):1449–1458. https://pubmed.ncbi.nlm.nih.gov/33629972/
 - Steffens D, et al. Prevention of low back pain: a systematic review and meta-analysis. *JAMA Internal Medicine* 2016. https://search.pedro.org.au/search-results/record-detail/44791
 - Vispute SS, Smith JD, LeCheminant JD, Hurley KS. The effect of abdominal exercise on abdominal fat. *J Strength Cond Res* 2011;25(9):2559–2564. https://pubmed.ncbi.nlm.nih.gov/21804427/
+- Wolf M, Androulakis-Korakakis P, Fisher J, Schoenfeld B, et al. Partial vs full range of motion resistance training: a systematic review and meta-analysis. *International Journal of Strength and Conditioning* 2023. https://doaj.org/article/99e86b317bec40f5abc2f0008358737e
 - A proposed model to test the hypothesis of exercise-induced localized fat reduction (spot reduction), including a systematic review with meta-analysis. *Human Movement*. https://hummov.awf.wroc.pl/A-proposed-model-to-test-the-hypothesis-of-exercise-induced-localized-fat-reduction,143162,0,2.html
 
 ## Change log
@@ -321,3 +353,4 @@ No decision is due in V1. Every gate in V2 and V3 applies these laws. Gate defau
 | --- | --- | --- |
 | 2.0 · V1 | Wed 7 Oct 2026 | Created Principles & Evidence: eight laws with evidence grades, the three columns, the effort scale, realistic expectations by phase, four control loops, the safety framework and myths. Shipped P03 in Google Sans Flex. One correction to earlier wording: the push-up trial showed equal strength gains to bench pressing, not proven equal muscle growth; V1 now says so. |
 | 2.1 · V1 | Thu 29 Oct 2026 | Restart: Day 1 is now Sat 31 Oct 2026, so the weekly fuel check moves to Saturday and the Week 12 deload is no longer the Christmas week. P03 is retired; its laws and effort scale moved onto the W1 Command sheet (A3). The laws themselves are unchanged. |
+| 2.2 · V1 | Tue 1 Dec 2026 | Restart on Tue 1 Dec 2026; the weekly check moves to Tuesday. The three columns became three levels (Beginner, Intermediate, Advanced), each with a bodyweight and a gym option: Laws 1, 2, 5 and 8 and section 4 reworded to match, with the 8-week push-up versus bench trial added to Law 2. New section 10, "Why these exercises", gives the evidence behind the exercise choices (long muscle lengths, seated leg curls, overhead triceps work, standing calf raises, heavier gym options for strength). New myth: lifting makes you bulky. The laws themselves are unchanged. |
